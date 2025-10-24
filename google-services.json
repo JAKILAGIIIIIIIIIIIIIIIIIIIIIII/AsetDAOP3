@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841983014149",
+    "project_id": "asetdaop3-2ec65",
+    "storage_bucket": "asetdaop3-2ec65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841983014149:android:5452e289f4e9cf15ae336c",
+        "android_client_info": {
+          "package_name": "com.example.monitoring_aset_it"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCARQcMqeOHAF8GKAG6MOnuJNG-rgW_o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
